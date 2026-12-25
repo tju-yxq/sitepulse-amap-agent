@@ -1,0 +1,18 @@
+[Unit]
+Description=SitePulse (商址智策) FastAPI Backend Service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/amap-site-agent/backend
+EnvironmentFile=-/opt/amap-site-agent/backend/.env
+ExecStart=/opt/amap-site-agent/venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000 --workers 2
+Restart=always
+RestartSec=3
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

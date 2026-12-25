@@ -1,0 +1,32 @@
+# Environment & Secrets (NEVER commit!)
+.env
+.env.*
+**/.env
+**/.env.*
+deploy/.env.deploy
+!backend/.env.example
+!**/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+venv/
+.venv/
+*.egg-info/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# Logs & OS / Editor
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
